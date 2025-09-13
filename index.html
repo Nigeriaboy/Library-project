@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
+    <title>Library</title>
+</head>
+<body>
+    <header>
+        <div id="library-icon-container">
+            <svg id="library-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>library</title><path d="M12,8A3,3 0 0,0 15,5A3,3 0 0,0 12,2A3,3 0 0,0 9,5A3,3 0 0,0 12,8M12,11.54C9.64,9.35 6.5,8 3,8V19C6.5,19 9.64,20.35 12,22.54C14.36,20.35 17.5,19 21,19V8C17.5,8 14.36,9.35 12,11.54Z" /></svg>
+        </div>
+        <div id="library-text-container">
+            <p>LIBRARY</p>
+        </div>
+    </header>
+
+    <div id="add-new-book-btn">
+            <p>ADD NEW BOOK </p>
+            <span><svg id="add-book-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><title>book-plus-outline</title><path d="M13.09 20C13.21 20.72 13.46 21.39 13.81 22H6C4.89 22 4 21.11 4 20V4C4 2.9 4.89 2 6 2H18C19.11 2 20 2.9 20 4V13.09C19.67 13.04 19.34 13 19 13C18.66 13 18.33 13.04 18 13.09V4H13V12L10.5 9.75L8 12V4H6V20H13.09M20 18V15H18V18H15V20H18V23H20V20H23V18H20Z" /></svg></span>
+    </div>
+    <div id="form-container">
+        <form id="form">
+            <label for="book-name">BOOK NAME:</label>
+            <input type="text" id="book-name" name="name" placeholder="e.g   Malcom X" required autocomplete="off" autofocus>
+            <label for="author">AUTHOR:</label>
+            <input type="text" id="author" name="author" placeholder="e.g  I don't know" required autocomplete="off" autofocus>
+            <label for="pages">Number of Pages:</label>
+            <input type="number" name="pages" id="pages" required autocomplete="off" autofocus>
+            
+            <label for="read"><input type="radio" name="read" id="read" value="has been read" required autocomplete="off" autofocus> Has been Read </label>
+            
+            <label for="not-read"><input type="radio" name="read" id="not-read" value="not yet read" required autocomplete="off" autofocus> Has not been Read </label>
+
+            <div>
+                <input type="submit" value="Submit">
+                <input type="button" value="Cancel" id="cancel-btn">
+            </div>
+        </form>
+    </div>
+
+    <main>
+        <div id="card-container">
+            
+        </div>
+    </main>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

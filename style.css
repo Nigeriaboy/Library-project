@@ -1,0 +1,198 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    height: 100vh;
+    font-family: "Special Gothic Expanded One";
+
+    --background-color--: #4A088C;
+    --lining--: #AEA7D9;
+    --color--: white;
+    --header-bg-color: #6112aa;
+
+    background-color: var(--background-color--);
+}
+
+header {
+    border-bottom: solid 1px var(--lining--);
+    background-color: var(--header-bg-color);
+    color: var(--color--);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+}
+
+#library-text-container {
+    font-size: clamp(20px, 10vw,85px);
+}
+
+#library-icon {
+    width: clamp(20px, 10vw,85px);
+    fill: var(--lining--);
+    margin-right: 15px;
+}
+
+#form-container {
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    z-index: 1;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 0px 50px 0px;
+    background-color: rgba(47, 3, 71, 0.9);
+    color: var(--color--);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    transition: all ease-in-out 0.3s;
+}
+
+#form-container form{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+#form-container form label {
+    margin-bottom: 5px;
+    margin-top: 15px;
+}
+
+#form-container form input:not(input[type='radio']) {
+    height: 30px;
+    padding-left: 10px;
+}
+
+#form-container form input[type='radio']{
+    vertical-align: middle;
+}
+
+#form-container label[for='read'] {
+    margin-top: 15px;
+}
+
+#form-container label[for='not-read']{
+    margin: 0;
+    margin-top: 5px;
+}
+
+#form-container form div {
+    margin-top: 15px;
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+#form-container form div input {
+    padding: 0px;
+    background-color: green;
+    border: none;
+    color: var(--color--);
+    font-size: 15px;
+    transition: all ease-in-out 0.6s;
+}
+
+#form-container form div input:active {
+    cursor: pointer;
+    border: solid 1px;
+}
+
+#add-new-book-btn {
+    margin-top: 50px;
+    margin-right: 50px;
+    margin-bottom: 30px;
+    width: 220px;
+    padding: 10px;
+    background-color: green;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: clamp(20px, 1vw,px);
+    transition: all ease-in-out 0.2s;
+}
+
+#add-new-book-btn:hover {
+    cursor: pointer;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.5);
+}
+
+
+#add-book-icon {
+    fill: var(--color--);
+    width: clamp(20px, 3vw,30px);
+    vertical-align: middle;
+}
+
+/** MAIN **/
+
+main {
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+}
+
+#card-container {
+    height: 600px;
+    width: clamp(200px,90%,1500px);
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px,1fr));
+    gap: 20px;
+    padding: 10px;
+    color: var(--color--);
+
+}
+
+.card {
+    border: solid 1.5px var(--lining--);
+    background-color: var(--header-bg-color);
+    padding: 20px;
+    position: relative;
+}
+
+.card:hover{
+    cursor: pointer;
+}
+
+.card > p:not(.book-name) {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 13px;
+    color: var(--lining--);
+    margin-top: 10px;
+}
+
+.book-name{
+    font-size: 20px;
+    margin-bottom: 35px;
+}
+
+.book-name:hover {
+    text-decoration: underline;
+}
+
+.delete-icon-container {
+    position: absolute;
+    bottom: 5px;
+    right: 15px;
+}
+
+.delete-icon {
+    fill:   var(--lining--);
+    width: min(30px, 6vw);
+    transition: all ease-in-out 0.2s;
+    vertical-align: middle;
+}
+
+.delete-icon:hover {
+    fill: red;
+}
+
